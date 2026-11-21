@@ -269,7 +269,7 @@ Contributions, suggestions, and improvements are welcome!
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **ZaBir Hasan**
 
