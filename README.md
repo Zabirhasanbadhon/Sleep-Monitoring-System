@@ -1,7 +1,7 @@
 # 🛌 Sleep Monitoring System
 
 <p align="center">
-  <strong>AI-Powered Sleep Detection & Workplace Monitoring</strong>
+  <strong>Sleep Detection & Workplace Monitoring</strong>
   <br />
   Real-time computer vision system for detecting sleeping behavior using YOLO and Python.
 </p>
